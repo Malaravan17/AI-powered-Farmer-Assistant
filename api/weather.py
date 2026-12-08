@@ -25,3 +25,5 @@ def get_weather_forecast(
         db,
         farm_id
     )
+
+#Added structure
