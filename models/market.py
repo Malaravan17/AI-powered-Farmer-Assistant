@@ -23,3 +23,5 @@ class Market(Base):
         "District",
         back_populates="markets"
     )
+
+    #Created Market Advisory
