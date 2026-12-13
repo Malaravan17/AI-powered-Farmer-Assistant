@@ -298,3 +298,5 @@ def sync_markets_for_farm(
 #     response.raise_for_status()
 
 #     return response.json()
+
+#worked with all ways to insert market API's to Database
