@@ -55,3 +55,4 @@ def sync_districts(db: Session = Depends(get_db)):
 
 
 #Created Maket API
+#Conneced PostgreSQL to it and tested
