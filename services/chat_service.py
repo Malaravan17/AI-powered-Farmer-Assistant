@@ -47,3 +47,5 @@ def delete_chat(db: Session, chat_id: int):
     return {
         "message": "Chat Deleted Successfully"
     }
+
+#Tried with chat history. But dosent work
