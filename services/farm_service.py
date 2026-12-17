@@ -104,4 +104,4 @@ def delete_farm(
         "message": "Farm Deleted Successfully"
     }
 
-#connected and checked db with this api servies.
+#connected and checked db with this api servies
