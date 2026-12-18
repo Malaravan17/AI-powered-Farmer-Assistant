@@ -68,3 +68,4 @@ def build_prompt(
         prompt += f"{market}\n\n"
 
     return prompt
+#worked with how to build prompt
