@@ -16,4 +16,4 @@ def ask_gemini(prompt: str):
     )
 
     return response.text
-#checked with different gemini models. Most of them are not working.
+#checked with different gemini models. Most of them are not working
