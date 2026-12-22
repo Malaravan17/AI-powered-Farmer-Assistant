@@ -43,4 +43,4 @@ def process_question(
 
     return response
 
-#Understood this after 2 days.
+#Understood this after 2 days
