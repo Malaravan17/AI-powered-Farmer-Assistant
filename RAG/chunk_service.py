@@ -14,3 +14,4 @@ def split(text: str) -> list[str]:
     chunks = text_splitter.split_text(text)
 
     return chunks
+#Finally after working for almost 20 days, I came to RAG.
