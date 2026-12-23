@@ -3,17 +3,20 @@ __pycache__/
 *.py[cod]
 *.pyo
 
-# Virtual environment
+# Virtual environments
 venv/
 env/
 .mal/
-
-venv/
-env/
 .ris/
 
-venv/
-env/
-.env/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
 
-config/
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
