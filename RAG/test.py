@@ -14,4 +14,4 @@ print(type(embedding))
 print(len(embedding))
 
 print(embedding[:10])
-#Testing effectively in all possible ways.
+#Felt difficult to understand EMbeddings.
