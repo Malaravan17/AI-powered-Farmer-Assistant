@@ -14,4 +14,4 @@ print(type(embedding))
 print(len(embedding))
 
 print(embedding[:10])
-#Felt difficult to understand EMbeddings.
+#Felt difficult to understand Embeddings.
